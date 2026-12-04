@@ -1,1 +1,0 @@
-{ "name": "legacy-system", "version": "2.0.0", "private": true, "description": "LEGACY SYSTEM V2.0 — PWA", "scripts": { "test": "node --test tests/engine.test.js", "start": "python3 -m http.server 8080" } }
