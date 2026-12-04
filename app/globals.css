@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body { background: #0a0a0f; color: #e8e6e3; font-family: Tajawal, Inter, system-ui, sans-serif; }
+
+@layer components {
+  .card { @apply rounded-2xl border border-legacy-line bg-legacy-panel p-4; }
+  .btn { @apply inline-flex min-h-[40px] items-center justify-center gap-1 rounded-lg border border-legacy-line bg-legacy-panel px-4 py-2 text-sm text-legacy-fg transition-colors hover:border-legacy-gold disabled:cursor-not-allowed disabled:opacity-50; }
+  .btn-gold { @apply border-legacy-gold bg-legacy-gold font-bold text-black hover:bg-legacy-goldsoft; }
+  .btn-danger { @apply border-red-600 text-red-400 hover:bg-red-950; }
+  .input { @apply min-h-[40px] w-full rounded-lg border border-legacy-line bg-legacy-dark px-3 py-2 text-legacy-fg placeholder:text-legacy-muted; }
+}
+
+:focus-visible { outline: 2px solid #d4af37; outline-offset: 2px; }
+.bar { transition: width 0.6s ease; }
+.toast { animation: pop 0.35s ease; }
+@keyframes pop { from { transform: translateY(-8px) scale(0.97); opacity: 0; } to { transform: none; opacity: 1; } }
+
+html[data-motion="reduced"] *, html[data-motion="reduced"] *::before, html[data-motion="reduced"] *::after {
+  animation: none !important; transition: none !important;
+}
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
